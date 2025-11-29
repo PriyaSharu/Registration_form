@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+<div class="glass-box">
+    <h2>Registration System</h2>
+    
+    <form onsubmit="return validateForm()" method="POST" action="submit.php">
+        <input type="text" name="name" placeholder="Full Name" id="name">
+        <input type="email" name="email" placeholder="Email Address" id="email">
+        <input type="text" name="phone" placeholder="Mobile Number" id="phone">
+        
+        <select name="gender" id="gender">
+            <option value="">Select Gender</option>
+            <option>Female</option>
+            <option>Male</option>
+            <option>Other</option>
+        </select>
+        
+        <input type="date" name="dob" id="dob">
+        <textarea name="address" placeholder="Home Address" id="address"></textarea>
+        
+        <button type="submit">Register</button>
+    </form>
+</div>
+
+</body>
+</html>
